@@ -47,7 +47,7 @@ Repeat the block for as many projects as you like.
 
 > A full-stack matrimonial web application built for the South Indian community. Users can browse profiles, send interests, chat with accepted connections, and manage their own profile — all in one place.
 
-**Tech stack:** Django · PostgreSQL
+**Tech stack:** React · Node.js · PostgreSQL
 **Source:** [GitHub](#)
 
 ---
